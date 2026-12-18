@@ -3,39 +3,66 @@
 > 일일 루틴이 매일 한 장씩 쌓는 **받은 편지함**. 쓸 만한 것은 `Design/01~08` 설계 문서나 `TODO.md`로 옮긴다.
 > 주제별로 보려면 [BY_TOPIC.md](BY_TOPIC.md). 이 파일은 `python Design/tidy.py`가 만든다 (손으로 고치지 말 것).
 
-총 179일치 · 마지막 2026-11-28
+총 199일치 · 마지막 2026-12-18
 
-## 2026-11
+## 2026-12
 
 | 날짜 | 조사한 게임 | 기술 주제 | 완성 기능 |
 |---|---|---|---|
-| [11-28](2026-11-28.md) | Stardew Valley + Heave Ho | Crop Growth Resource System | Legal Notice / License Screen |
-| [11-27](2026-11-27.md) | Card-en-Ciel, Soul Knight Prequel | Room Prefab Reuse Architecture | Controller Hot-plug & Device Assignment |
-| [11-26](2026-11-26.md) | Towerborne | 상점 리롤 & 가격 에스컬레이션 | 인게임 조작 도움말 오버레이 |
-| [11-25](2026-11-25.md) | Trigger Witch, Bastion | Sprite 실루엣/오클루전 시스템 | Steam 트레이딩 카드 |
-| [11-24](2026-11-24.md) | Sifu, Monster Hunter World | Enemy Hearing/Sound Detection System | Softlock Prevention System |
-| [11-23](2026-11-23.md) | Steel Assault, Despot's Game | 발소리·표면 사운드 시스템 | 런 맵 갈림길 선택 UI |
-| [11-22](2026-11-22.md) | Bleed 2, Trinity Fusion | 장비 발동 효과 처리 파이프라인 | 비대칭 코-옵 튜토리얼 설계 |
-| [11-21](2026-11-21.md) | Inscryption, Panzer Paladin | 런타임 절차적 2D 메시 생성 | Unity Cloud Diagnostics |
-| [11-20](2026-11-20.md) | Victor Vran, Operation Tango | Sprite Trail Ghost Effect | Player Review Request System |
-| [11-19](2026-11-19.md) | Rotwood, HoloCure | 전장 설치 오브젝트 시스템 | 협동 UI 분할 소유권 |
-| [11-18](2026-11-18.md) | Alina of the Arena | 절차적 유기 방 형태 생성 | 기기별 버튼 프롬프트 자동 전환 |
-| [11-17](2026-11-17.md) | Rayman Legends | Wall Launch & Chain Damage System | Asymmetric Co-op Balance Design |
-| [11-16](2026-11-16.md) | Wildermyth, Crab Champions | Enemy Split Clone System | Platform Submission Certification Process |
-| [11-15](2026-11-15.md) | Cadence of Hyrule | Bezier Spline Path System | Tutorial Seen-State Persistence System |
-| [11-14](2026-11-14.md) | We Need to Go Deeper / Garden Story | Unity Sprite Shape 오가닉 지형 | 멀미 방지 카메라 접근성 |
-| [11-13](2026-11-13.md) | Lies of P / Neva | 게임패드 아날로그 스틱 보정 | 런 중간 나가기·이어하기 UX |
-| [11-12](2026-11-12.md) | Cassette Beasts | 스쿼시 앤 스트레치 | 게임 내 플레이어 설문 |
-| [11-11](2026-11-11.md) | Dave the Diver, Don't Starve Together | Utility AI for Enemy Decision Making | Persistent Overworld Visual Progression |
-| [11-10](2026-11-10.md) | Torchlight II, Neoverse | Stat Modifier Stack Runtime System | Indie QA Playtesting Process |
-| [11-09](2026-11-09.md) | Ultros | Poisson Disc Scatter System | Content Unlock Pacing Design |
-| [11-08](2026-11-08.md) | Nova Drift, Monster Sanctuary | GC-Free Unity Patterns | 이스터에그 & 숨겨진 콘텐츠 시스템 |
-| [11-07](2026-11-07.md) | Path of Achra | ScriptableObject Event Channel Architecture | Solo Co-op Fallback / AI Partner System |
-| [11-06](2026-11-06.md) | Fight'N Rage, Tandem: A Tale of Shadows | AI Director 동적 도전 관리 | 자동화 밸런스 시뮬레이션 |
-| [11-04](2026-11-04.md) | ANVIL (한국 협동 로그라이트), Hammerwatch (2013 협동 던전 크롤러) | Animated Tilemap Environment System | Korean GRAC Rating System |
-| [11-03](2026-11-03.md) | Struggling, Hellcard | 2D Inverse Kinematics | Devlog & SNS 전략 |
-| [11-02](2026-11-02.md) | Griftlands | 적 소환 예고 시스템 | 개인 기록 아카이브 |
-| [11-01](2026-11-01.md) | Apocalypse Party | Tilemap Composite Collider 최적화 | Attract Mode / 자동 데모 화면 |
+| [12-18](2026-12-18.md) | Slay the Spire 2 | 원소 반응 시스템 | 세이브 파일 백업·손상 복구 |
+| [12-17](2026-12-17.md) | Shotgun King + Biped | 이야기 진행 플래그 시스템 | 조작법 참고 화면 |
+| [12-16](2026-12-16.md) | Clair Obscur: Expedition 33 + SteamWorld Heist 2 | 비대칭 협동 공유 자원 경제 설계 | 로어 파편 수집 시스템 |
+| [12-15](2026-12-15.md) | UFO50 + Stellar Blade | Hitscan 근접 타격 감지 | 개인정보 동의 화면 (GDPR/Steam) |
+| [12-14](2026-12-14.md) | RAD + Foregone | 멀티플레이어 적 타겟 우선순위 | 에셋 라이선스 추적 |
+| [12-13](2026-12-13.md) | Astral Chain | Unity Splines 이동 경로 | 대화 기록(백로그) UI |
+| [12-12](2026-12-12.md) | Backpack Battles | 그리드 인벤토리 드래그앤드롭 | 2인 공유 세이브 설계 |
+| [12-11](2026-12-11.md) | Pyre, Shovel Knight Pocket Dungeon | Equipment Sprite Layer Visual System | DLC and Expansion Architecture |
+| [12-10](2026-12-10.md) | Pizza Tower + Shovel Knight | Multi-Frame Hit Window System | Endless Survival Mode |
+| [12-09](2026-12-09.md) | Overcooked 2 + Left 4 Dead 2 | Item Comparison UI | New Game Plus System |
+| [12-08](2026-12-08.md) | Luck Be a Landlord + Boneraiser Minions | Dynamic Destructible Props System | Runtime Debug Overlay System |
+| [12-07](2026-12-07.md) | Hotline Miami | Player Charge Attack Hold-Release System | Animated Main Menu Background System |
+| [12-06](2026-12-06.md) | Ultrakill · Path of Exile 2 | 확률 보정 시스템 (Pity System) | Steam 가격 책정 & 출시 타이밍 전략 |
+| [12-05](2026-12-05.md) | Void Bastards · Metal Slug | 아이템 분해·해체(Salvage) 시스템 | 디스플레이 모드 · 해상도 · 전체화면 시스템 |
+| [12-04](2026-12-04.md) | NeuroVoider | Co-op Emote & Ping Communication System | Co-op Two-Player Profile System |
+| [12-03](2026-12-03.md) | Tribes of Midgard, Dead Estate | 절차적 복도 생성 | 첫 실행 화면 흐름 |
+| [12-02](2026-12-02.md) | Tactical Breach Wizards | 2D 전투 데칼 / 흔적 마크 시스템 | 애니메이션 런 종료 추모 화면 |
+| [12-01](2026-12-01.md) | Dragon's Crown, Scarlet Tower | 쉐이더 복합 상태이상 시각화 | 2인 협동 인연 성장 시스템 |
+
+<details><summary><b>2026-11</b> (29일)</summary>
+
+| 날짜 | 조사한 게임 | 기술 주제 | 완성 기능 |
+|---|---|---|---|
+| [11-30](2026-11/2026-11-30.md) | Lara Croft and the Guardian of Light, Kill Knight | Roguelike 아이템 중복 업그레이드 시스템 | Dynamic Graphics Quality Auto-Detection System |
+| [11-29](2026-11/2026-11-29.md) | Gunstar Heroes + Olija | 환경 스토리텔링 | 아케이드 스코어 어택 모드 |
+| [11-28](2026-11/2026-11-28.md) | Stardew Valley + Heave Ho | Crop Growth Resource System | Legal Notice / License Screen |
+| [11-27](2026-11/2026-11-27.md) | Card-en-Ciel, Soul Knight Prequel | Room Prefab Reuse Architecture | Controller Hot-plug & Device Assignment |
+| [11-26](2026-11/2026-11-26.md) | Towerborne | 상점 리롤 & 가격 에스컬레이션 | 인게임 조작 도움말 오버레이 |
+| [11-25](2026-11/2026-11-25.md) | Trigger Witch, Bastion | Sprite 실루엣/오클루전 시스템 | Steam 트레이딩 카드 |
+| [11-24](2026-11/2026-11-24.md) | Sifu, Monster Hunter World | Enemy Hearing/Sound Detection System | Softlock Prevention System |
+| [11-23](2026-11/2026-11-23.md) | Steel Assault, Despot's Game | 발소리·표면 사운드 시스템 | 런 맵 갈림길 선택 UI |
+| [11-22](2026-11/2026-11-22.md) | Bleed 2, Trinity Fusion | 장비 발동 효과 처리 파이프라인 | 비대칭 코-옵 튜토리얼 설계 |
+| [11-21](2026-11/2026-11-21.md) | Inscryption, Panzer Paladin | 런타임 절차적 2D 메시 생성 | Unity Cloud Diagnostics |
+| [11-20](2026-11/2026-11-20.md) | Victor Vran, Operation Tango | Sprite Trail Ghost Effect | Player Review Request System |
+| [11-19](2026-11/2026-11-19.md) | Rotwood, HoloCure | 전장 설치 오브젝트 시스템 | 협동 UI 분할 소유권 |
+| [11-18](2026-11/2026-11-18.md) | Alina of the Arena | 절차적 유기 방 형태 생성 | 기기별 버튼 프롬프트 자동 전환 |
+| [11-17](2026-11/2026-11-17.md) | Rayman Legends | Wall Launch & Chain Damage System | Asymmetric Co-op Balance Design |
+| [11-16](2026-11/2026-11-16.md) | Wildermyth, Crab Champions | Enemy Split Clone System | Platform Submission Certification Process |
+| [11-15](2026-11/2026-11-15.md) | Cadence of Hyrule | Bezier Spline Path System | Tutorial Seen-State Persistence System |
+| [11-14](2026-11/2026-11-14.md) | We Need to Go Deeper / Garden Story | Unity Sprite Shape 오가닉 지형 | 멀미 방지 카메라 접근성 |
+| [11-13](2026-11/2026-11-13.md) | Lies of P / Neva | 게임패드 아날로그 스틱 보정 | 런 중간 나가기·이어하기 UX |
+| [11-12](2026-11/2026-11-12.md) | Cassette Beasts | 스쿼시 앤 스트레치 | 게임 내 플레이어 설문 |
+| [11-11](2026-11/2026-11-11.md) | Dave the Diver, Don't Starve Together | Utility AI for Enemy Decision Making | Persistent Overworld Visual Progression |
+| [11-10](2026-11/2026-11-10.md) | Torchlight II, Neoverse | Stat Modifier Stack Runtime System | Indie QA Playtesting Process |
+| [11-09](2026-11/2026-11-09.md) | Ultros | Poisson Disc Scatter System | Content Unlock Pacing Design |
+| [11-08](2026-11/2026-11-08.md) | Nova Drift, Monster Sanctuary | GC-Free Unity Patterns | 이스터에그 & 숨겨진 콘텐츠 시스템 |
+| [11-07](2026-11/2026-11-07.md) | Path of Achra | ScriptableObject Event Channel Architecture | Solo Co-op Fallback / AI Partner System |
+| [11-06](2026-11/2026-11-06.md) | Fight'N Rage, Tandem: A Tale of Shadows | AI Director 동적 도전 관리 | 자동화 밸런스 시뮬레이션 |
+| [11-04](2026-11/2026-11-04.md) | ANVIL (한국 협동 로그라이트), Hammerwatch (2013 협동 던전 크롤러) | Animated Tilemap Environment System | Korean GRAC Rating System |
+| [11-03](2026-11/2026-11-03.md) | Struggling, Hellcard | 2D Inverse Kinematics | Devlog & SNS 전략 |
+| [11-02](2026-11/2026-11-02.md) | Griftlands | 적 소환 예고 시스템 | 개인 기록 아카이브 |
+| [11-01](2026-11/2026-11-01.md) | Apocalypse Party | Tilemap Composite Collider 최적화 | Attract Mode / 자동 데모 화면 |
+
+</details>
 
 <details><summary><b>2026-10</b> (31일)</summary>
 
