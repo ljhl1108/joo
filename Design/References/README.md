@@ -285,7 +285,7 @@
 | [UFO 50](Game/UFO50.md) | 2026-12-15 |
 | [ULTRAKILL](Game/Ultrakill.md) | 2026-12-06 |
 | [Ultros](Game/Ultros.md) | 2026-11-09 |
-| [Undermine](Game/UnderMine.md) | 2026-10-14 |
+| [Undermine](Game/Undermine.md) | 2026-10-14 |
 | [Unravel Two](Game/Unravel_Two.md) | 2026-07-23 |
 | [Unsighted](Game/Unsighted.md) | 2026-07-21 |
 | [Vagante](Game/Vagante.md) | 2026-09-13 |
