@@ -15,3 +15,6 @@ Design/References/Art/*_gallery/
 
 # 표에서 자동 생성되는 보기 화면 (원본은 Design/Data/*.csv)
 Design/Data/*.html
+
+# 아트 작업 폴더 (다른 에이전트의 작업물·레퍼런스 수만 장 — 이 저장소에 올리지 않음)
+Art/
