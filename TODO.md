@@ -45,7 +45,7 @@
 
 - [ ] ❓ **그림 방식 정하기** — ㉠ 픽셀 v3 / ㉡ 일반 그림 + 뼈대 (R11 — ⏸ 멈춤) / ㉢ **3D, Death's Door 형태** (12-28 사람이 원하는 쪽)
 - [ ] 👤 **3D 시험 방 해 보기** — 유니티 브랜치 `test/3d-room` (`f7a47be`), 메뉴 `OnionCat > Test 3D > Open Test Room` → Play. 볼 것: 내려다보는 각도 · 거리감과 조준 · 캐릭터 크기 · 방 넓이 (각도·시야각은 씬의 `View3D`에서 플레이 중에 조절)
-- [ ] 👤 3D 기술 시험 ② — 고양이 컨셉 그림으로 AI 3D 도구에서 모델 하나 뽑아 보기 (닮았는지 · 손질이 얼마나 필요한지)
+- [ ] 👤 3D 기술 시험 ② — 고양이 모델 하나 뽑아 보기: 아트 요청 **R12** 보내기 → Tripo 충전 $5~10 → 🤖 뽑기·손질·시험 방에 세우기 ([Guides/ai_3d_modeling](Guides/ai_3d_modeling.md) 4장)
 - [ ] ❓ 3D로 간다면 — 모델·움직임을 누가 어떻게 만드나 (AI 도구 · Blender · 외주) · 콘텐츠 양 줄이기 (적 43종 · 스테이지 6) · 첫 목표는 밀밭 한 스테이지
 아래 줄들은 ㉠ 기준 — 방식이 정해지면 다시 쓴다:
 - [ ] 🤖 바뀌는 것 조사 — Pixel Perfect Camera · 가져오기 3종(`FinalArtImporter` · `BackgroundArtImporter` · `PaintedRoomImporter`)의 읽는 폴더와 PPU · 충돌체 · 사거리 · 통로 폭 · 적 수
