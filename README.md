@@ -11,7 +11,9 @@
 | 알고 싶은 것 | 문서 |
 |---|---|
 | 어떤 게임인가 (한 장 요약) | [GameConcept.md](GameConcept.md) |
-| 지금 무엇을 하고 있나 · 다음 할 일 | [TODO.md](TODO.md) |
+| **지금 어디인가** — 열린 줄기 · 마지막으로 한 것 · 다음 한 걸음 · 급한 결정 | [STATUS.md](STATUS.md) |
+| 남은 할 일 (줄기별 + 보관함) | [TODO.md](TODO.md) |
+| 임시로 해 둔 것 — 무엇으로 바뀌나 | [TEMP.md](TEMP.md) |
 | 그림 할 일 | [TODO_Art.md](TODO_Art.md) |
 | 지금 게임에 실제로 들어간 것 · 최근 진행 | [Design/00_Implemented.md](Design/00_Implemented.md) |
 | 설계 (왜 이렇게 만드나 · 앞으로 만들 것) | [Design/](Design/README.md) — 캐릭터 · 적 · 맵 · 전투 · 아이템 · 수치 · 이야기 · 한 판 흐름 |

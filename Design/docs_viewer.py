@@ -24,7 +24,7 @@ SKIP_DIRS = {".git", ".claude", "Art", "Tools", "node_modules"}
 
 # 왼쪽 목록 — (묶음 이름, [(경로, 보이는 이름)]) . 목록에 없는 문서도 링크·검색으로 열 수 있다
 NAV = [
-    ("시작", [("README.md", "문서 지도"), ("GameConcept.md", "게임 컨셉"), ("TODO.md", "할 일"), ("TODO_Art.md", "그림 할 일")]),
+    ("시작", [("STATUS.md", "현황 — 지금 어디"), ("TODO.md", "할 일"), ("TODO_Art.md", "그림 할 일"), ("TEMP.md", "임시 목록"), ("README.md", "문서 지도"), ("GameConcept.md", "게임 컨셉")]),
     ("설계", [
         ("Design/00_Implemented.md", "00 구현된 것 · 진행 기록"),
         ("Design/01_Characters.md", "01 캐릭터"),
