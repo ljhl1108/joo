@@ -14,6 +14,7 @@
 - **아트 요청 표** (`TODO_Art.md`)는 네 단계 — 요청 전 → 요청함(👤 체크) → 도착(👤 체크, `Art/Final`에 승인본) → 연결됨(🤖). 요청을 쓸 때 **'같이 바뀌는 게임 작업'** 칸을 채운다 (그림만 바꾸면 끝나지 않는 것)
 - **아트 쪽은 따로 움직인다** (다른 에이전트, 지침 `AGENTS.md` · 규격 `Art/README.md` · 진행 `Art/Work`). 그림과 관련된 작업을 시작하기 전에 `Art/README.md`의 규격과 `Art/Final`에 무엇이 있는지를 **직접 확인**할 것 — 이 문서의 그림 규격이 낡았을 수 있다
   - ⚠ 2026-12-20부터 아트는 **v3 규격** (가상 화면 960×540 × 2배 · 고양이 약 51×54도트). 게임은 아직 아래 "픽셀 밀도" 규격이고 `Art/Final`은 비어 있다 → 게임이 v3를 따라갈지 정해지기 전에는 **가져오기 메뉴 3종(Import Final Art · Import Backgrounds · Import Painted Rooms)을 돌리지 말 것**
+- **3D 시험** (2026-12-28, 유니티 브랜치 `test/3d-room` — 결정 전이라 `master`에 합치지 말 것): `Assets/Test3D`. 게임은 XY 평면 그대로, **높이 = -Z**. 배경은 `Environment`(-90도 돌려 안쪽은 Y가 위) + 판정은 `Colliders2D`, 방은 `Test3DBuilder.cs` → 메뉴 `OnionCat > Test 3D > Build Test Room`(다시 만들면 씬을 손으로 고친 것은 사라짐). 모델 = `Actor3D`, 카메라 = `View3D`
 
 ---
 
