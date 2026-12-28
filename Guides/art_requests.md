@@ -21,16 +21,16 @@ AI 3D 도구에 넣을 그림. 바구니를 멘 채로 넣으면 몸과 한 덩�
 ## 먼저 볼 것
 C:\workspace\claude\Game_Develop\OnionCat\Art\Reference\Concepts\Party_Cat_Turnarounds_v1\
   CAT1_CR7_4dir.png  ← 고양이의 얼굴 · 털 무늬 · 체형 · 바구니의 기준
-  CAT8_CR1_4dir.png  ← 양파의 기준
+  CAT8_CR1_4dir.png  ← 양파의 색 · 모양의 기준 (연보라. 이 그림에는 얼굴이 없다 — 얼굴은 새로 넣는다)
 
 ## 그릴 것 (각각 따로 된 PNG, 2048×2048)
-1. CAT1_Front / CAT1_Side / CAT1_Back — 고양이 몸만. 바구니 · 어깨끈 · 작물 없음
+1. CAT1_Front / CAT1_Side / CAT1_Back — 고양이 몸만. **꼬리** · 바구니 · 어깨끈 · 작물 없음
    - 자세: 두 발로 똑바로 서서 **팔을 옆으로 45도 벌림**. 다리는 어깨너비로 벌려 두 다리 사이가 보이게.
-     꼬리는 엉덩이에서 뒤로 곧게 뻗고 끝만 살짝 위로 (몸이나 다리에 닿지 않게)
    - 정면 · 정확한 옆(오른쪽을 봄) · 정확한 뒤. 비스듬한 방향 금지. 원근 없이
    - 입은 다물고, 눈은 뜬 채, 평온한 얼굴
 2. BASKET_Front / BASKET_Side — 빈 짚 바구니. 끈 없이
-3. ONION_Front / ONION_Side / ONION_Back — 얼굴 있는 양파 + 잎 4 ~ 5가닥 (잎은 굵고 덩어리지게)
+3. ONION_Front / ONION_Side / ONION_Back — 얼굴(까만 점 눈 둘 + 작은 미소) 있는 양파 + 잎 4 ~ 5가닥 (잎은 굵고 덩어리지게, 서로 떨어지게)
+4. TAIL_Side — 꼬리만 따로. 거의 곧게 눕히고 끝만 살짝 위로. 뿌리 쪽 끝은 평평하게
 
 ## 규칙
 - 세 방향의 **키 · 귀 끝 · 눈 · 손 · 발바닥 높이가 같은 줄**에 있을 것 (높이 차이 10px 이하)
@@ -47,14 +47,80 @@ CAT1_Check.png — 세 방향을 나란히 놓고 귀 끝 · 눈 · 손 · 발�
 작업은 Art\Work 규칙대로, 최종 승인 후 Art\Final\Model_Sheets_v1\CAT1\ 에
 
 ## 합격 기준
-- [ ] PNG 8장(고양이 3 · 바구니 2 · 양파 3) + Check, 2048×2048
+- [ ] PNG 9장(고양이 3 · 바구니 2 · 양파 3 · 꼬리 1) + Check, 2048×2048
 - [ ] 세 방향의 귀 끝 · 발바닥 높이 차이 10px 이하
 - [ ] 팔과 몸통 사이 · 두 다리 사이로 배경이 보임 (앞 · 뒤)
-- [ ] 고양이 그림에 바구니 · 끈 · 작물이 없음
+- [ ] 고양이 그림에 꼬리 · 바구니 · 끈 · 작물이 없음
 - [ ] 같은 재질 안에 명암이 없음
 ```
 
-**오면 게임 세션이 할 일**: Tripo로 3 ~ 4번 뽑아 비교 → Blender에서 부위 나누고 손질 → 3D 시험 방의 도형 고양이와 교체 → 나란히 비교.
+### R12-B. 레퍼런스 이미지 없이 쓰는 프롬프트
+
+그림을 첨부하지 않고 글만으로 요청할 때. 이미지 생성 AI는 영어를 더 정확히 따르므로 영어로 쓴다. 한 칸이 요청 하나.
+**순서**: ① 앞모습을 마음에 들 때까지 → ② 그 앞모습을 첨부해 옆·뒤 (우리 레퍼런스는 필요 없고, 방금 만든 그림만 쓴다) → ③ 나머지는 따로. 첨부가 아예 안 되는 도구면 ①② 대신 ④.
+글만으로는 새벽이와 똑같이 나오지 않는다 — **비슷한 새 고양이**가 나온다. 새벽이 그대로여야 하면 위의 R12를 쓴다.
+
+**① 고양이 앞모습**
+
+```text
+Orthographic FRONT view model reference of one cute chibi kitten standing upright on two legs. Full body, centered, square image.
+
+Character: small orange tabby kitten. Big round head about half of the total height, wide soft cheeks, two rounded triangular ears with pink insides. A cream-white blaze runs from the forehead between the eyes down to the muzzle and widens over the whole lower face. Two short darker-orange stripes on each cheek. Large black oval eyes set wide apart, tiny black nose, small gentle "w"-shaped closed mouth. Compact rounded body, cream chest and belly, orange back and sides. Short stubby arms and legs, orange with cream mitten-like paws, no separate fingers.
+
+Pose: neutral symmetrical A-pose, arms held 45 degrees away from the body, legs apart so the background is clearly visible between the arms and torso and between the legs. Calm expression, eyes open, mouth closed.
+
+Style: clean 2D cartoon illustration, flat solid colors, one color per area, very thin dark outline. Fur shown only as simple large shapes.
+
+Background: plain uniform light gray #D8D8D8.
+
+Do not include: tail, basket, backpack, straps, clothes, collar, plant, weapon, whiskers, fur strands, shading, highlights, gradients, cast shadow, floor, text, labels, arrows, multiple views, perspective.
+```
+
+**② 옆모습 · 뒷모습** — ①에서 고른 그림을 첨부하고 한 번에 하나씩
+
+```text
+Using the attached front view as the exact same character, draw the orthographic RIGHT SIDE view (facing right, true 90-degree profile). Same A-pose, same flat colors, same thin outline, same light gray background #D8D8D8, same image size. Ear tips, eyes, paws and soles must stay at exactly the same heights as in the attached image. No tail. No shading, shadow, text or perspective.
+```
+
+```text
+Using the attached front view as the exact same character, draw the orthographic BACK view (true 180 degrees). Show only the back of the head and ears, orange fur, a few simple darker-orange stripes on the back; no face visible. Same A-pose, same flat colors, same thin outline, same light gray background #D8D8D8, same image size. Ear tips, paws and soles must stay at exactly the same heights as in the attached image. No tail. No shading, shadow, text or perspective.
+```
+
+**③ 따로 만들 것** — 꼬리 · 바구니 · 양파
+
+```text
+One isolated cartoon cat tail, no animal. Thick soft tube, side view, almost straight and horizontal, tip curving slightly upward. Alternating orange and cream rings, cream rounded tip, the base end is flat and orange. Flat solid colors, very thin dark outline, plain light gray background #D8D8D8. No shading, shadow, text.
+```
+
+```text
+One empty round wicker basket planter for a small backpack, orthographic front view. Slightly wider at the top than at the bottom, thick rounded rim, broad simple woven bands in warm brown, dark soil just below the rim. Chunky toy-like shape. Flat solid colors, very thin dark outline, plain light gray background #D8D8D8. No straps, plant, animal, shading, shadow, text.
+```
+
+```text
+One cute onion character, orthographic front view. Round pearl-lilac bulb with a soft pink-purple tint and a few broad vertical bands, small friendly face with two black dot eyes and a tiny smile, four thick chunky green sprout leaves growing from the top and clearly separated from each other. Flat solid colors, very thin dark outline, plain light gray background #D8D8D8. No pot, soil, arms, legs, shading, shadow, text.
+```
+
+**④ 첨부가 안 되는 도구** — 세 방향을 한 장에 (크기가 서로 맞기 쉽다. 받은 뒤 🤖가 세 장으로 자른다)
+
+```text
+Character model sheet, exactly three orthographic full-body views of the SAME character side by side with wide gaps between them: FRONT, RIGHT SIDE profile, BACK. All three have identical height; ear tips, eyes, paws and soles line up horizontally.
+
+Character: cute chibi orange tabby kitten standing upright on two legs. Big round head about half of the total height, rounded triangular ears with pink insides, cream-white blaze from forehead to muzzle and cream lower face, two short darker-orange stripes on each cheek, large black oval eyes set wide apart, tiny black nose, small closed "w"-shaped mouth. Compact body, cream chest and belly, orange back, short stubby limbs with cream mitten-like paws.
+
+Pose: symmetrical A-pose, arms 45 degrees away from the body, legs apart. Style: clean 2D cartoon, flat solid colors, very thin dark outline, plain light gray background #D8D8D8. Wide landscape image.
+
+Do not include: tail, basket, straps, clothes, plant, weapon, whiskers, shading, highlights, cast shadow, floor, text, labels, arrows, perspective, extra views.
+```
+
+**⑤ 그림을 건너뛰고 3D 도구에 바로** — Tripo · Meshy의 "글 → 3D" 칸에. 가장 빠르지만 얼굴을 고르기 어렵다 (느낌 확인용)
+
+```text
+Cute chibi orange tabby kitten standing upright on two short legs, symmetrical A-pose with arms away from the body, big round head half of total height, rounded ears, cream-white blaze and muzzle, large black oval eyes, cream belly, cream mitten paws, smooth simple toy-like shapes, stylized low-poly game character, flat hand-painted colors, no tail, no clothes, no accessories, no base
+```
+
+**고를 때 보는 것** — 팔 밑과 다리 사이가 뚫려 있나 · 꼬리나 바구니가 몰래 붙지 않았나 · 정면이 정말 정면인가 (두 눈 크기가 같은가) · 그림자가 없나. 하나라도 어긋나면 그 문장만 고쳐 다시 뽑는다.
+
+**오면 게임 세션이 할 일**: Tripo로 뽑아 비교 (안내서 4장) → Blender에서 부위 나누고 손질 → 3D 시험 방의 도형 고양이와 교체 → 나란히 비교.
 
 ---
 
