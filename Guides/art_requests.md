@@ -118,12 +118,24 @@ New fur colors, like the sky just before sunrise: the head, sides, arms and legs
 Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, floor shadow or extra views.
 ```
 
-샴을 보고 싶으면 위에서 `Face:`와 `New fur colors` 두 문단만 바꾼다:
+**1-샴. 고양이 앞모습 — 8번 샴고양이 후보** (첨부 순서가 **1번과 반대**: `CAT8_CR1_4dir.png` → `CAT1_CR7_4dir.png`)
 
 ```text
-Face: large oval eyes with bright sky-blue irises, dark pupils and one small white dot each, tiny nose, small closed smiling mouth. No whiskers. Paws are smooth round mittens with no finger or toe lines.
-New fur colors, like a Siamese kitten: the head, body, upper arms and upper legs are warm light cream. The ears, the center of the face, the lower arms, paws and feet are dark chocolate brown. No stripes and no orange fur.
+Generate one single square image containing one character, once.
+
+The first attached image is the character to draw: the cream and dark brown Siamese kitten with blue eyes. Keep its face, colors, markings and cute chubby proportions. Leave out its straw hat, teal scarf, spear, basket, straps, onion and tail.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
+
+The attached kittens are in a fighting stance and turned at an angle. Draw the Siamese kitten in a new pose instead: standing still and facing the viewer directly, perfectly symmetrical. It stands upright on two short legs set apart, with both arms held out to the sides and slightly down, and empty paws. The background is visible between each arm and the body, and between the legs.
+
+Proportions: a very large round head about half of the total height, wide cheeks, two big ears fully visible, a plump rounded body, short thick arms and legs.
+Face: large oval eyes with bright sky-blue irises, dark pupils and one small white dot each, tiny dark nose, small closed smiling mouth that is still readable against the dark fur. No whiskers. Paws are smooth round mittens with no finger or toe lines.
+Markings: the head and body are warm light cream. One symmetrical dark brown patch covers the center of the face, around the nose, mouth and inner half of the eyes. The top of the head and the cheeks stay cream. The ears are dark brown with soft pink insides. The lower arms and paws, and the lower legs and feet, are dark brown. No stripes.
+
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No clothes, text, lines, floor shadow or extra views.
 ```
+
+샴으로 정하면: 2 · 3번의 두 번째 첨부를 `CAT1_CR7_4dir.png`로 바꾸고, 4번 꼬리는 첨부 순서를 반대로 한 뒤 `Colors from left to right:` 문장을 `Color: solid dark brown, no rings.`로, `a striped tail`을 `a dark brown tail`로 바꾼다.
 
 **2. 고양이 옆모습 (오른쪽을 봄)** — 털색과 상관없이 같은 프롬프트
 
@@ -153,7 +165,7 @@ The second attached image is only a reference for the shared art style of this g
 The first image shows the kitten from the front. Draw a new view instead: the same kitten seen from directly behind, facing away from the viewer, perfectly symmetrical. We see only the back of the head, the backs of the ears, the back, and the backs of the arms and legs. The face, belly and pink inner ears are not visible.
 
 It stands still and upright on two short legs set apart, with both arms held out to the sides and slightly down, and the same total height as in the first image. The background is visible between each arm and the body, and between the legs.
-Colors: the back of the head and the whole back are covered in the kitten's main fur color, with no patches and no stripes. The arms, legs, paws and feet have the same colors as in the front view. Paws are smooth round mittens with no finger or toe lines.
+Colors: the back of the head and the whole back are covered in the kitten's main fur color, with no patches and no stripes. The backs of the ears have the same outer color as in the front view. The arms, legs, paws and feet have the same colors as in the front view. Paws are smooth round mittens with no finger or toe lines.
 
 Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. The lower back is smooth, with no tail and no mark where a tail would be. No basket, straps, text, lines, floor shadow or extra views.
 ```
