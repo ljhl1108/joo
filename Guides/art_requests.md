@@ -9,6 +9,7 @@
 ## R12. 3D로 만들 고양이의 기준 그림 — 앞 · 옆 · 뒤 (`Model_Sheets_v1/CAT1`)
 
 AI 3D 도구에 넣을 그림. 바구니를 멘 채로 넣으면 몸과 한 덩어리가 되므로 **몸 · 바구니 · 작물을 따로** 그린다. 쓰는 법은 [ai_3d_modeling](ai_3d_modeling.md).
+어느 것을 쓰나: **제미나이 웹 채팅이면 R12-C** (한 장씩) · 폴더를 읽고 파일을 저장하는 아트 에이전트면 바로 아래 프롬프트 · 첨부할 그림 없이 글만으로면 R12-B.
 
 ```text
 # 요청: 3D 모델을 만들기 위한 기준 그림(모델 시트) — 고양이 CAT1 · 바구니 · 양파
@@ -53,6 +54,146 @@ CAT1_Check.png — 세 방향을 나란히 놓고 귀 끝 · 눈 · 손 · 발�
 - [ ] 고양이 그림에 꼬리 · 바구니 · 끈 · 작물이 없음
 - [ ] 같은 재질 안에 명암이 없음
 ```
+
+### R12-C. 제미나이(나노바나나) 웹 채팅용 — 한 번에 한 장씩
+
+웹 채팅은 한 번에 한 장만 그리므로 R12를 **7장으로 나눈 것**. 저장 경로 · 크기 맞추기 · 확인용 가로줄은 제미나이에게 시키지 않는다 — 받은 뒤 🤖가 한다.
+
+**쓰는 법**
+- **번호마다 새 채팅**을 연다 (틀린 그림이 있는 채팅에서 이어 하면 그 그림을 따라간다). 고칠 때만 같은 채팅에서.
+- 첨부는 **적힌 순서대로** 올린다 — 프롬프트가 "첫 번째 그림 · 두 번째 그림"으로 부른다.
+- **1번이 마음에 들기 전에는 2 · 3번으로 가지 않는다.** 2 · 3번은 1번 결과를 첨부한다.
+- 받은 그림은 `Art/3D/Nanobanana3/3D model sheet/`에 아래 이름으로. 원본 크기로 내려받을 것 (화면 캡처 ✗).
+
+**첨부할 그림이 있는 곳**
+- 기준 그림: `Art/Reference/Concepts/Party_Cat_Turnarounds_v1/`
+- 자세 그림: `Art/Work/Cats/CAT1_ModelReference/previous/PNG/` (아트 에이전트의 첫 판 — 방향과 무늬가 맞다. `current`의 새 판은 얼굴이 달라졌으니 쓰지 않는다)
+
+| 번호 | 저장할 이름 | 첨부 (순서대로) |
+|---|---|---|
+| 1 | CAT1_Front | 기준 `CAT1_CR7_4dir.png` → 자세 `Front.png` |
+| 2 | CAT1_Side | **1번 결과** → 자세 `FacingRight.png` |
+| 3 | CAT1_Back | **1번 결과** → 자세 `Back.png` |
+| 4 | TAIL_Side | 기준 `CAT1_CR7_4dir.png` |
+| 5 | BASKET_Front | 기준 `CAT1_CR7_4dir.png` |
+| 6 | ONION_Front | 기준 `CAT8_CR1_4dir.png` |
+| 7 | ONION_Back | **6번 결과** |
+
+바구니 옆 · 양파 옆은 뺐다 — 둥근 물건이라 앞모습과 거의 같다.
+
+**1. 고양이 앞모습**
+
+```text
+Generate one single square image containing one character, once.
+
+The first attached image is the character design: the orange and cream kitten. Copy its face, markings, colors and proportions exactly. Ignore its basket, straps, sunflower, tail and walking pose.
+The second attached image shows the pose and viewing angle to use.
+
+Draw this kitten in an exact orthographic FRONT view, perfectly symmetrical, standing upright on two legs. Arms are straight and held 45 degrees out from the body. Legs are apart. The background is clearly visible between each arm and the torso, and between the legs.
+
+Markings: a cream blaze starts at the top of the forehead, runs between the eyes and widens over the whole lower face. Exactly two short dark-orange stripes on each cheek. Cream chest and belly, cream paws and feet. All other fur is plain solid orange: no stripes on the forehead, arms, legs or body.
+
+Face: large dark brown oval eyes, each with one small white dot, tiny nose, small closed smiling mouth, calm expression. No whiskers.
+Hands and feet are smooth round mittens with no finger or toe lines.
+
+Style: clean 2D cartoon, thin dark brown outline, every area filled with one flat solid color. No shading, gradients or highlights on the fur.
+Background: plain solid light gray #D8D8D8. The whole body is visible, centered, with an empty margin around it.
+No tail, basket, straps, plant, clothes, floor shadow, text, labels, lines or extra views.
+```
+
+**2. 고양이 옆모습 (오른쪽을 봄)**
+
+```text
+Generate one single square image containing one character, once.
+
+The first attached image is the finished front view of the character. Draw the exact same character with the same colors, markings, outline and size.
+The second attached image shows the viewing angle and pose to use.
+
+Draw an exact orthographic SIDE view, a true 90-degree profile facing right. Only ONE eye, ONE ear, ONE arm and ONE leg are visible, because the far ones are completely hidden behind the near ones. The near arm hangs down against the side of the body. The nose points straight to the right edge of the image.
+
+The top of the ear, the eye, the chin and the soles are at the same heights as in the first image. The cheek has exactly two short dark-orange stripes. The cream of the lower face and belly continues from the front view. The back of the head, the back and the outer arm and leg are plain solid orange, and the paw and foot are cream mittens with no finger or toe lines.
+
+Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
+The back is smooth: no tail and no tail stump. No whiskers, basket, straps, floor shadow, text, labels, lines or extra views. Not a three-quarter view.
+```
+
+**3. 고양이 뒷모습**
+
+```text
+Generate one single square image containing one character, once.
+
+The first attached image is the finished front view of the character. Draw the exact same character with the same colors, outline and size, seen from directly behind.
+The second attached image shows the viewing angle and pose to use.
+
+Draw an exact orthographic BACK view, perfectly symmetrical. The outer silhouette is the same as in the first image: same ears, same head width, same arms held 45 degrees out, same legs apart. The ear tips, hands and soles are at the same heights.
+
+The back of the head, the backs of the ears, the back, arms and legs are plain solid orange, with no stripes and no patches. Only the paws and feet are cream, as smooth mittens with no finger or toe lines. No face, no inner ear pink, no belly visible.
+
+Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
+The lower back is smooth: no tail, no tail stump and no mark where a tail would be. No basket, straps, floor shadow, text, labels, lines or extra views.
+```
+
+**4. 꼬리**
+
+```text
+Generate one single square image containing one object, once.
+
+The attached image shows a kitten with a striped tail. Draw only that tail as a separate object, with no cat.
+
+Side view of a thick, soft, rounded tube of even thickness, lying almost straight and horizontal, with only the tip curving slightly upward. The left end is the base: flat cut and orange. From left to right: orange, cream ring, orange, cream ring, orange, then a large rounded cream tip.
+
+Clean 2D cartoon style: thin dark brown outline, every area one flat solid color, no shading, gradients or fur strands. Plain solid light gray background #D8D8D8, object centered with an empty margin. No shadow, text, labels or extra views.
+```
+
+**5. 바구니**
+
+```text
+Generate one single square image containing one object, once.
+
+The attached image shows a kitten carrying a woven brown basket. Draw only that basket as a separate, empty object, with no cat and no plant.
+
+Exact front view at eye level, perfectly symmetrical. A round basket slightly wider at the top than at the bottom, with a thick rounded rim and a simple weave of large chunky blocks, about five rows. Warm brown like the attached image, with a lighter rim.
+
+Clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading, gradients or fine straw texture. Plain solid light gray background #D8D8D8, object centered with an empty margin. No straps, handles, soil, plant, shadow, text, labels or extra views.
+```
+
+**6. 양파 앞모습**
+
+```text
+Generate one single square image containing one character, once.
+
+The attached image shows a cat carrying a purple onion in a basket. Draw only that onion as a separate character, with no cat and no basket. Keep its lilac color, round bulb shape and green leaves.
+
+Exact front view, whole bulb visible down to its rounded bottom. The bulb is lilac, pale at the top, with a few broad vertical bands. Four thick, chunky, rounded green leaves grow from the top, spread apart so the background is visible between them.
+Add a simple face in the middle of the bulb: two small black oval eyes and a tiny smile.
+
+Clean 2D cartoon style: thin dark brown outline, every area one flat solid color, no shading, gradients or shiny highlights. Plain solid light gray background #D8D8D8, centered with an empty margin. No roots, soil, arms, legs, shadow, text, labels or extra views.
+```
+
+**7. 양파 뒷모습**
+
+```text
+Generate one single square image containing one character, once.
+
+The attached image is the front view of an onion character. Draw the exact same onion seen from directly behind, with the same size, outline, colors and vertical bands. The leaves are the same leaves mirrored left to right. There is no face on this side.
+
+Same clean 2D cartoon style with flat solid colors and no shading. Plain solid light gray background #D8D8D8. No shadow, text, labels or extra views.
+```
+
+**틀렸을 때 — 같은 채팅에 한 줄만** (한 번에 하나씩. 두 번 고쳐도 안 되면 새 채팅에서 처음부터)
+
+| 틀린 것 | 보낼 문장 |
+|---|---|
+| 이마 · 몸에 줄무늬 | `Keep everything else identical. Remove all stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.` |
+| 옆모습이 비스듬함 | `Keep everything else identical. Turn the character to a true 90-degree profile: hide the far ear, far arm and far leg completely.` |
+| 손가락 · 발가락 선 | `Keep everything else identical. Remove all finger and toe lines so the paws are smooth mittens.` |
+| 꼬리나 끈이 붙음 | `Keep everything else identical. Remove the tail and straps completely.` |
+| 명암이 들어감 | `Keep everything else identical. Replace all shading with flat solid colors.` |
+| 글자 · 선이 들어감 | `Keep everything else identical. Remove all text and lines from the image.` |
+
+**사람이 볼 것**: 얼굴이 새벽이인가 · 옆모습에 눈 · 귀 · 팔 · 다리가 **하나씩만** 보이나 · 팔 밑과 다리 사이가 뚫렸나 · 줄무늬가 볼에만 있나. 키가 조금씩 다른 것은 🤖가 맞추니 다시 뽑지 않아도 된다.
+
+**🤖가 할 것**: 고양이만 잘라 내기 (구석의 제미나이 표시는 여백과 함께 빠진다) → 2048×2048 · 배경색 통일 → 세 방향의 귀 끝 · 발바닥 높이 맞추기 → 가로줄 확인 그림.
 
 ### R12-B. 레퍼런스 이미지 없이 쓰는 프롬프트
 
