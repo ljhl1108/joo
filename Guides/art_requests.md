@@ -65,49 +65,26 @@ CAT1_Check.png — 세 방향을 나란히 놓고 귀 끝 · 눈 · 손 · 발�
 - **1번이 마음에 들기 전에는 2 · 3번으로 가지 않는다.** 2 · 3번은 1번 결과를 첨부한다.
 - 받은 그림은 `Art/3D/Nanobanana3/3D model sheet/`에 아래 이름으로. 원본 크기로 내려받을 것 (화면 캡처 ✗).
 
-**첨부할 그림이 있는 곳**
-- 기준 그림: `Art/Reference/Concepts/Party_Cat_Turnarounds_v1/`
-- 마음에 든 그림: `Art/3D/Nanobanana3/3D model sheet/Gemini_Generated_Image_b41ec5b58ccbd5a0.png` (12-29, 세 방향이 한 장에 있는 것)
-- ⚠ **완성된 자세 그림(`CAT1_ModelReference/previous/PNG`의 Front 등)은 첨부하지 않는다** — 자세만 참고하라고 써도 그림체와 체형까지 그대로 베낀다 (12-29에 겪음). 자세는 글로만 설명한다.
+**첨부할 그림** — 모두 `Art/Reference/Concepts/Party_Cat_Turnarounds_v1/`에 있다. "1번 결과"는 방금 고른 앞모습.
 
 | 번호 | 저장할 이름 | 첨부 (순서대로) |
 |---|---|---|
-| 1-가 | CAT1_Front | 마음에 든 그림 한 장만 — **그 모습 그대로 앞모습만 뽑기** |
-| 1-나 | CAT1_Front | 기준 `CAT1_CR7_4dir.png` → `CAT8_CR1_4dir.png` — 새로 그리기 |
-| 2 | CAT1_Side | **1번 결과**만 |
-| 3 | CAT1_Back | **1번 결과**만 |
-| 4 | TAIL_Side | 기준 `CAT1_CR7_4dir.png` |
-| 5 | BASKET_Front | 기준 `CAT1_CR7_4dir.png` |
-| 6 | ONION_Front | 기준 `CAT8_CR1_4dir.png` |
-| 7 | ONION_Back | **6번 결과** |
+| 1 | CAT1_Front | `CAT1_CR7_4dir.png` → `CAT8_CR1_4dir.png` |
+| 2 | CAT1_Side | **1번 결과** → `CAT8_CR1_4dir.png` |
+| 3 | CAT1_Back | **1번 결과** → `CAT8_CR1_4dir.png` |
+| 4 | TAIL_Side | `CAT1_CR7_4dir.png` → `CAT8_CR1_4dir.png` |
+| 5 | BASKET_Front | `CAT1_CR7_4dir.png` → `CAT8_CR1_4dir.png` |
+| 6 | ONION_Front | `CAT8_CR1_4dir.png` → `CAT1_CR7_4dir.png` |
+| 7 | ONION_Back | **6번 결과** → `CAT1_CR7_4dir.png` |
 
 바구니 옆 · 양파 옆은 뺐다 — 둥근 물건이라 앞모습과 거의 같다.
 
-1-가와 1-나는 **둘 중 하나만** 하면 된다.
+**써 보고 알게 된 것 (12-29)** — 새 프롬프트를 쓸 때도 이 틀을 따른다
+- ✅ **두 장 첨부 + 역할 나누기**: 첫 장 = 그릴 것, 둘째 장 = 그림체 참고만. 그리고 "첨부한 그림은 이런 자세인데, **대신 새 자세로** 그려라"를 글로 쓴다
+- ❌ 한 장만 첨부하고 "그대로 유지"라고 쓰면 → 자세와 작물까지 그대로 다시 나온다
+- ❌ 원하는 자세로 완성된 그림을 첨부하면 → 그 그림의 체형 · 그림체까지 베낀다
 
-**1-가. 고양이 앞모습 — 마음에 든 그림에서 그대로**
-
-```text
-Generate one single square image containing one character, once.
-
-The attached image is a sheet showing the same kitten three times. Use only the LEFT kitten, the front view. Redraw that exact kitten alone, larger, centered in the image.
-
-Keep its design unchanged: the same face, eyes, head shape, ears, body proportions, pose, colors, markings and line thickness. Do not redesign, slim down or restyle it.
-
-Change only these things:
-- Remove all titles, labels, colored lines and boxes, and complete the parts they were covering, including the eye and the feet.
-- Remove the short finger and toe lines so the paws are smooth mittens.
-
-Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, tail, floor shadow or extra views.
-```
-
-이마 · 팔다리 · 몸의 줄무늬는 원래 새벽이에게 없는 것이다. 없애려면 `Change only these things` 목록 끝에 한 줄을 더한다:
-
-```text
-- Remove the stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.
-```
-
-**1-나. 고양이 앞모습 — 기준 그림 두 장으로 새로**
+**1. 고양이 앞모습 — 지금의 주황**
 
 ```text
 Generate one single square image containing one character, once.
@@ -124,46 +101,75 @@ Markings: a cream blaze from the forehead widening over the lower face, two shor
 Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, floor shadow or extra views.
 ```
 
-**2. 고양이 옆모습 (오른쪽을 봄)**
+**1-색. 고양이 앞모습 — 새벽하늘색 후보** (털색은 아직 결정 전. 첨부는 1번과 같다)
 
 ```text
 Generate one single square image containing one character, once.
 
-The attached image is the finished front view of the character. Draw the exact same character with the same head and body proportions, colors, markings, outline and size.
+The first attached image shows the character's shape: the kitten. Keep its face, head shape and cute chubby proportions, but give it the new fur colors described below. Leave out its basket, straps, sunflower and tail.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
 
-Draw an exact orthographic SIDE view, a true 90-degree profile facing right. Only ONE eye, ONE ear, ONE arm and ONE leg are visible, because the far ones are completely hidden behind the near ones. The near arm hangs down against the side of the body. The nose points straight to the right edge of the image.
+The attached kittens are walking and turned at an angle. Draw the kitten in a new pose instead: standing still and facing the viewer directly, perfectly symmetrical. It stands upright on two short legs set apart, with both arms held out to the sides and slightly down. The background is visible between each arm and the body, and between the legs.
 
-The top of the ear, the eye, the chin and the soles are at the same heights as in the attached image. All markings continue naturally from the front view, with no new ones added. The back of the head and the back are orange, and the paw and foot are cream mittens with no finger or toe lines.
+Proportions: a very large round head about half of the total height, wide cheeks, big ears, a plump rounded body, short thick arms and legs.
+Face: large oval eyes with warm amber irises, big dark pupils and one small white dot each, tiny nose, small closed smiling mouth. No whiskers. Paws are smooth round mittens with no finger or toe lines.
+New fur colors, like the sky just before sunrise: the head, sides, arms and legs are soft dusty blue-gray with a slight lavender tint. The forehead blaze, lower face, chest, belly, paws and feet are warm pale peach-cream. The inner ears are soft coral pink. Two short darker slate-blue stripes on each cheek. No other stripes and no orange fur.
 
-Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
-The back is smooth: no tail and no tail stump. No whiskers, basket, straps, floor shadow, text, labels, lines or extra views. Not a three-quarter view.
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, floor shadow or extra views.
 ```
 
-**3. 고양이 뒷모습**
+샴을 보고 싶으면 위에서 `Face:`와 `New fur colors` 두 문단만 바꾼다:
+
+```text
+Face: large oval eyes with bright sky-blue irises, dark pupils and one small white dot each, tiny nose, small closed smiling mouth. No whiskers. Paws are smooth round mittens with no finger or toe lines.
+New fur colors, like a Siamese kitten: the head, body, upper arms and upper legs are warm light cream. The ears, the center of the face, the lower arms, paws and feet are dark chocolate brown. No stripes and no orange fur.
+```
+
+**2. 고양이 옆모습 (오른쪽을 봄)** — 털색과 상관없이 같은 프롬프트
 
 ```text
 Generate one single square image containing one character, once.
 
-The attached image is the finished front view of the character. Draw the exact same character with the same colors, outline and size, seen from directly behind.
+The first attached image is the character to draw: the kitten standing and facing the viewer. Keep its fur colors, markings, head size, chubby proportions and outline.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
 
-Draw an exact orthographic BACK view, perfectly symmetrical. The outer silhouette is the same as in the attached image: same ears, same head width, same arms held 45 degrees out, same legs apart. The ear tips, hands and soles are at the same heights.
+The first image shows the kitten from the front. Draw a new view instead: the same kitten turned to face the right edge of the image, seen exactly from its side. This is a true 90-degree profile, like a side silhouette. Only one eye, one ear, one arm and one leg are visible, because the far ones are completely hidden behind the near ones. The nose is the point furthest to the right on the face.
 
-The back of the head, the backs of the ears, the back, arms and legs are orange. If the attached image has stripes on the arms, legs or sides of the body, continue the same ones; add no new markings and no patches. Only the paws and feet are cream, as smooth mittens with no finger or toe lines. No face, no inner ear pink, no belly visible.
+It stands still and upright. The near arm hangs straight down against the side of the body. The back is smooth and round, with nothing attached to it.
+Proportions: the same very large round head about half of the total height, the same plump body and short thick limbs, and the same total height as in the first image.
+Markings: continue the markings of the front view around to the side, and add no new ones. The cheek stripes, if any, are on the side of the head. Paws are smooth round mittens with no finger or toe lines.
 
-Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
-The lower back is smooth: no tail, no tail stump and no mark where a tail would be. No basket, straps, floor shadow, text, labels, lines or extra views.
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No tail, basket, straps, whiskers, text, lines, floor shadow or extra views.
 ```
 
-**4. 꼬리**
+**3. 고양이 뒷모습** — 털색과 상관없이 같은 프롬프트
+
+```text
+Generate one single square image containing one character, once.
+
+The first attached image is the character to draw: the kitten standing and facing the viewer. Keep its fur colors, head size, chubby proportions and outline.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
+
+The first image shows the kitten from the front. Draw a new view instead: the same kitten seen from directly behind, facing away from the viewer, perfectly symmetrical. We see only the back of the head, the backs of the ears, the back, and the backs of the arms and legs. The face, belly and pink inner ears are not visible.
+
+It stands still and upright on two short legs set apart, with both arms held out to the sides and slightly down, and the same total height as in the first image. The background is visible between each arm and the body, and between the legs.
+Colors: the back of the head and the whole back are covered in the kitten's main fur color, with no patches and no stripes. The arms, legs, paws and feet have the same colors as in the front view. Paws are smooth round mittens with no finger or toe lines.
+
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. The lower back is smooth, with no tail and no mark where a tail would be. No basket, straps, text, lines, floor shadow or extra views.
+```
+
+**4. 꼬리** (새벽하늘색으로 정하면 `orange`를 `dusty blue-gray`로, `cream`을 `pale peach-cream`으로 바꾼다)
 
 ```text
 Generate one single square image containing one object, once.
 
-The attached image shows a kitten with a striped tail. Draw only that tail as a separate object, with no cat.
+The first attached image shows a kitten with a striped tail. The only thing to draw is that tail, as a separate object. Leave out the kitten, basket and flower.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
 
-Side view of a thick, soft, rounded tube of even thickness, lying almost straight and horizontal, with only the tip curving slightly upward. The left end is the base: flat cut and orange. From left to right: orange, cream ring, orange, cream ring, orange, then a large rounded cream tip.
+The attached tail is curved and joined to the body. Draw it in a new pose instead: lying almost straight and horizontal, seen from the side, with only the tip curving slightly upward. It is a thick, soft, rounded tube of even thickness. The left end is flat, where it was joined to the body.
+Colors from left to right: orange, cream ring, orange, cream ring, orange, then a large rounded cream tip.
 
-Clean 2D cartoon style: thin dark brown outline, every area one flat solid color, no shading, gradients or fur strands. Plain solid light gray background #D8D8D8, object centered with an empty margin. No shadow, text, labels or extra views.
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole object is visible with an empty margin around it. No animal, text, lines, floor shadow or extra views.
 ```
 
 **5. 바구니**
@@ -171,11 +177,12 @@ Clean 2D cartoon style: thin dark brown outline, every area one flat solid color
 ```text
 Generate one single square image containing one object, once.
 
-The attached image shows a kitten carrying a woven brown basket. Draw only that basket as a separate, empty object, with no cat and no plant.
+The first attached image shows a kitten carrying a woven brown basket. The only thing to draw is that basket, as a separate empty object. Leave out the kitten, straps, flower and soil.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
 
-Exact front view at eye level, perfectly symmetrical. A round basket slightly wider at the top than at the bottom, with a thick rounded rim and a simple weave of large chunky blocks, about five rows. Warm brown like the attached image, with a lighter rim.
+The attached basket is partly hidden and seen at an angle. Draw it in a new view instead: complete, seen straight from the front at eye level, perfectly symmetrical. It is a round basket, slightly wider at the top than at the bottom, with a thick rounded rim and about five rows of large chunky woven blocks. Warm brown with a lighter rim.
 
-Clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading, gradients or fine straw texture. Plain solid light gray background #D8D8D8, object centered with an empty margin. No straps, handles, soil, plant, shadow, text, labels or extra views.
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading, gradients or fine straw texture. Plain solid light gray background #D8D8D8. The whole object is visible with an empty margin around it. No animal, handles, plant, text, lines, floor shadow or extra views.
 ```
 
 **6. 양파 앞모습**
@@ -183,12 +190,13 @@ Clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading, 
 ```text
 Generate one single square image containing one character, once.
 
-The attached image shows a cat carrying a purple onion in a basket. Draw only that onion as a separate character, with no cat and no basket. Keep its lilac color, round bulb shape and green leaves.
+The first attached image shows a cat carrying a lilac onion in a basket. The only thing to draw is that onion, as a separate character. Leave out the cat, hat, spear and basket.
+The second attached image is only a reference for the shared art style and for the simple smiling face on the sunflower. Do not draw the kitten or the sunflower.
 
-Exact front view, whole bulb visible down to its rounded bottom. The bulb is lilac, pale at the top, with a few broad vertical bands. Four thick, chunky, rounded green leaves grow from the top, spread apart so the background is visible between them.
-Add a simple face in the middle of the bulb: two small black oval eyes and a tiny smile.
+The attached onion is partly hidden in the basket. Draw it in a new view instead: complete, seen straight from the front, with the whole round bulb visible down to its rounded bottom.
+The bulb is lilac, paler at the top, with a few broad vertical bands. Four thick, chunky, rounded green leaves grow from the top, spread apart so the background is visible between them. In the middle of the bulb is a simple face: two small black oval eyes and a tiny smile.
 
-Clean 2D cartoon style: thin dark brown outline, every area one flat solid color, no shading, gradients or shiny highlights. Plain solid light gray background #D8D8D8, centered with an empty margin. No roots, soil, arms, legs, shadow, text, labels or extra views.
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading, gradients or shiny highlights. Plain solid light gray background #D8D8D8. The whole character is visible with an empty margin around it. No roots, soil, arms, legs, text, lines, floor shadow or extra views.
 ```
 
 **7. 양파 뒷모습**
@@ -196,9 +204,12 @@ Clean 2D cartoon style: thin dark brown outline, every area one flat solid color
 ```text
 Generate one single square image containing one character, once.
 
-The attached image is the front view of an onion character. Draw the exact same onion seen from directly behind, with the same size, outline, colors and vertical bands. The leaves are the same leaves mirrored left to right. There is no face on this side.
+The first attached image is the character to draw: the lilac onion facing the viewer. Keep its shape, size, colors, vertical bands and outline.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
 
-Same clean 2D cartoon style with flat solid colors and no shading. Plain solid light gray background #D8D8D8. No shadow, text, labels or extra views.
+The first image shows the onion from the front. Draw a new view instead: the same onion seen from directly behind. There is no face on this side, only the plain bulb with its vertical bands. The leaves are the same leaves mirrored left to right.
+
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole character is visible with an empty margin around it. No text, lines, floor shadow or extra views.
 ```
 
 **틀렸을 때 — 같은 채팅에 한 줄만** (한 번에 하나씩. 두 번 고쳐도 안 되면 새 채팅에서 처음부터)
@@ -208,6 +219,7 @@ Same clean 2D cartoon style with flat solid colors and no shading. Plain solid l
 | 이마 · 몸에 줄무늬 (없애고 싶을 때) | `Keep everything else identical. Remove all stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.` |
 | 옆모습이 비스듬함 | `Keep everything else identical. Turn the character to a true 90-degree profile: hide the far ear, far arm and far leg completely.` |
 | 손가락 · 발가락 선 | `Keep everything else identical. Remove all finger and toe lines so the paws are smooth mittens.` |
+| 첨부한 그림의 자세가 그대로 나옴 | 고치지 말고 **새 채팅에서 다시** — 두 장을 순서대로 첨부했는지 확인 |
 | 꼬리나 끈이 붙음 | `Keep everything else identical. Remove the tail and straps completely.` |
 | 명암이 들어감 | `Keep everything else identical. Replace all shading with flat solid colors.` |
 | 글자 · 선이 들어감 | `Keep everything else identical. Remove all text and lines from the image.` |
