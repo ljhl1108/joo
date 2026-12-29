@@ -67,13 +67,15 @@ CAT1_Check.png — 세 방향을 나란히 놓고 귀 끝 · 눈 · 손 · 발�
 
 **첨부할 그림이 있는 곳**
 - 기준 그림: `Art/Reference/Concepts/Party_Cat_Turnarounds_v1/`
-- 자세 그림: `Art/Work/Cats/CAT1_ModelReference/previous/PNG/` (아트 에이전트의 첫 판 — 방향과 무늬가 맞다. `current`의 새 판은 얼굴이 달라졌으니 쓰지 않는다)
+- 마음에 든 그림: `Art/3D/Nanobanana3/3D model sheet/Gemini_Generated_Image_b41ec5b58ccbd5a0.png` (12-29, 세 방향이 한 장에 있는 것)
+- ⚠ **완성된 자세 그림(`CAT1_ModelReference/previous/PNG`의 Front 등)은 첨부하지 않는다** — 자세만 참고하라고 써도 그림체와 체형까지 그대로 베낀다 (12-29에 겪음). 자세는 글로만 설명한다.
 
 | 번호 | 저장할 이름 | 첨부 (순서대로) |
 |---|---|---|
-| 1 | CAT1_Front | 기준 `CAT1_CR7_4dir.png` → 자세 `Front.png` |
-| 2 | CAT1_Side | **1번 결과** → 자세 `FacingRight.png` |
-| 3 | CAT1_Back | **1번 결과** → 자세 `Back.png` |
+| 1-가 | CAT1_Front | 마음에 든 그림 한 장만 — **그 모습 그대로 앞모습만 뽑기** |
+| 1-나 | CAT1_Front | 기준 `CAT1_CR7_4dir.png` → `CAT8_CR1_4dir.png` — 새로 그리기 |
+| 2 | CAT1_Side | **1번 결과**만 |
+| 3 | CAT1_Back | **1번 결과**만 |
 | 4 | TAIL_Side | 기준 `CAT1_CR7_4dir.png` |
 | 5 | BASKET_Front | 기준 `CAT1_CR7_4dir.png` |
 | 6 | ONION_Front | 기준 `CAT8_CR1_4dir.png` |
@@ -81,24 +83,45 @@ CAT1_Check.png — 세 방향을 나란히 놓고 귀 끝 · 눈 · 손 · 발�
 
 바구니 옆 · 양파 옆은 뺐다 — 둥근 물건이라 앞모습과 거의 같다.
 
-**1. 고양이 앞모습**
+1-가와 1-나는 **둘 중 하나만** 하면 된다.
+
+**1-가. 고양이 앞모습 — 마음에 든 그림에서 그대로**
 
 ```text
 Generate one single square image containing one character, once.
 
-The first attached image is the character design: the orange and cream kitten. Copy its face, markings, colors and proportions exactly. Ignore its basket, straps, sunflower, tail and walking pose.
-The second attached image shows the pose and viewing angle to use.
+The attached image is a sheet showing the same kitten three times. Use only the LEFT kitten, the front view. Redraw that exact kitten alone, larger, centered in the image.
 
-Draw this kitten in an exact orthographic FRONT view, perfectly symmetrical, standing upright on two legs. Arms are straight and held 45 degrees out from the body. Legs are apart. The background is clearly visible between each arm and the torso, and between the legs.
+Keep its design unchanged: the same face, eyes, head shape, ears, body proportions, pose, colors, markings and line thickness. Do not redesign, slim down or restyle it.
 
-Markings: a cream blaze starts at the top of the forehead, runs between the eyes and widens over the whole lower face. Exactly two short dark-orange stripes on each cheek. Cream chest and belly, cream paws and feet. All other fur is plain solid orange: no stripes on the forehead, arms, legs or body.
+Change only these things:
+- Remove all titles, labels, colored lines and boxes, and complete the parts they were covering, including the eye and the feet.
+- Remove the short finger and toe lines so the paws are smooth mittens.
 
-Face: large dark brown oval eyes, each with one small white dot, tiny nose, small closed smiling mouth, calm expression. No whiskers.
-Hands and feet are smooth round mittens with no finger or toe lines.
+Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, tail, floor shadow or extra views.
+```
 
-Style: clean 2D cartoon, thin dark brown outline, every area filled with one flat solid color. No shading, gradients or highlights on the fur.
-Background: plain solid light gray #D8D8D8. The whole body is visible, centered, with an empty margin around it.
-No tail, basket, straps, plant, clothes, floor shadow, text, labels, lines or extra views.
+이마 · 팔다리 · 몸의 줄무늬는 원래 새벽이에게 없는 것이다. 없애려면 `Change only these things` 목록 끝에 한 줄을 더한다:
+
+```text
+- Remove the stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.
+```
+
+**1-나. 고양이 앞모습 — 기준 그림 두 장으로 새로**
+
+```text
+Generate one single square image containing one character, once.
+
+The first attached image is the character to draw: the orange and cream kitten. Keep its face, colors, markings and cute chubby proportions. Leave out its basket, straps, sunflower and tail.
+The second attached image is only a reference for the shared art style of this game. Do not draw anything from it.
+
+The attached kittens are walking and turned at an angle. Draw the orange kitten in a new pose instead: standing still and facing the viewer directly, perfectly symmetrical. It stands upright on two short legs set apart, with both arms held out to the sides and slightly down. The background is visible between each arm and the body, and between the legs.
+
+Proportions: a very large round head about half of the total height, wide cheeks, big ears, a plump rounded body, short thick arms and legs.
+Face: large dark oval eyes with one small white dot each, tiny nose, small closed smiling mouth. No whiskers. Paws are smooth round mittens with no finger or toe lines.
+Markings: a cream blaze from the forehead widening over the lower face, two short dark-orange stripes on each cheek, cream chest, belly, paws and feet. No other stripes.
+
+Style: clean 2D cartoon with a dark brown outline and flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8. The whole body is visible with an empty margin around it. No text, lines, floor shadow or extra views.
 ```
 
 **2. 고양이 옆모습 (오른쪽을 봄)**
@@ -106,12 +129,11 @@ No tail, basket, straps, plant, clothes, floor shadow, text, labels, lines or ex
 ```text
 Generate one single square image containing one character, once.
 
-The first attached image is the finished front view of the character. Draw the exact same character with the same colors, markings, outline and size.
-The second attached image shows the viewing angle and pose to use.
+The attached image is the finished front view of the character. Draw the exact same character with the same head and body proportions, colors, markings, outline and size.
 
 Draw an exact orthographic SIDE view, a true 90-degree profile facing right. Only ONE eye, ONE ear, ONE arm and ONE leg are visible, because the far ones are completely hidden behind the near ones. The near arm hangs down against the side of the body. The nose points straight to the right edge of the image.
 
-The top of the ear, the eye, the chin and the soles are at the same heights as in the first image. The cheek has exactly two short dark-orange stripes. The cream of the lower face and belly continues from the front view. The back of the head, the back and the outer arm and leg are plain solid orange, and the paw and foot are cream mittens with no finger or toe lines.
+The top of the ear, the eye, the chin and the soles are at the same heights as in the attached image. All markings continue naturally from the front view, with no new ones added. The back of the head and the back are orange, and the paw and foot are cream mittens with no finger or toe lines.
 
 Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
 The back is smooth: no tail and no tail stump. No whiskers, basket, straps, floor shadow, text, labels, lines or extra views. Not a three-quarter view.
@@ -122,12 +144,11 @@ The back is smooth: no tail and no tail stump. No whiskers, basket, straps, floo
 ```text
 Generate one single square image containing one character, once.
 
-The first attached image is the finished front view of the character. Draw the exact same character with the same colors, outline and size, seen from directly behind.
-The second attached image shows the viewing angle and pose to use.
+The attached image is the finished front view of the character. Draw the exact same character with the same colors, outline and size, seen from directly behind.
 
-Draw an exact orthographic BACK view, perfectly symmetrical. The outer silhouette is the same as in the first image: same ears, same head width, same arms held 45 degrees out, same legs apart. The ear tips, hands and soles are at the same heights.
+Draw an exact orthographic BACK view, perfectly symmetrical. The outer silhouette is the same as in the attached image: same ears, same head width, same arms held 45 degrees out, same legs apart. The ear tips, hands and soles are at the same heights.
 
-The back of the head, the backs of the ears, the back, arms and legs are plain solid orange, with no stripes and no patches. Only the paws and feet are cream, as smooth mittens with no finger or toe lines. No face, no inner ear pink, no belly visible.
+The back of the head, the backs of the ears, the back, arms and legs are orange. If the attached image has stripes on the arms, legs or sides of the body, continue the same ones; add no new markings and no patches. Only the paws and feet are cream, as smooth mittens with no finger or toe lines. No face, no inner ear pink, no belly visible.
 
 Same clean 2D cartoon style: thin dark brown outline, flat solid colors, no shading or gradients. Plain solid light gray background #D8D8D8.
 The lower back is smooth: no tail, no tail stump and no mark where a tail would be. No basket, straps, floor shadow, text, labels, lines or extra views.
@@ -184,14 +205,14 @@ Same clean 2D cartoon style with flat solid colors and no shading. Plain solid l
 
 | 틀린 것 | 보낼 문장 |
 |---|---|
-| 이마 · 몸에 줄무늬 | `Keep everything else identical. Remove all stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.` |
+| 이마 · 몸에 줄무늬 (없애고 싶을 때) | `Keep everything else identical. Remove all stripes from the forehead, arms, legs and body. Keep only the two stripes on each cheek.` |
 | 옆모습이 비스듬함 | `Keep everything else identical. Turn the character to a true 90-degree profile: hide the far ear, far arm and far leg completely.` |
 | 손가락 · 발가락 선 | `Keep everything else identical. Remove all finger and toe lines so the paws are smooth mittens.` |
 | 꼬리나 끈이 붙음 | `Keep everything else identical. Remove the tail and straps completely.` |
 | 명암이 들어감 | `Keep everything else identical. Replace all shading with flat solid colors.` |
 | 글자 · 선이 들어감 | `Keep everything else identical. Remove all text and lines from the image.` |
 
-**사람이 볼 것**: 얼굴이 새벽이인가 · 옆모습에 눈 · 귀 · 팔 · 다리가 **하나씩만** 보이나 · 팔 밑과 다리 사이가 뚫렸나 · 줄무늬가 볼에만 있나. 키가 조금씩 다른 것은 🤖가 맞추니 다시 뽑지 않아도 된다.
+**사람이 볼 것**: 얼굴이 새벽이인가 · 옆모습에 눈 · 귀 · 팔 · 다리가 **하나씩만** 보이나 · 팔 밑과 다리 사이가 뚫렸나 · 세 방향의 무늬가 같은가. 키가 조금씩 다른 것은 🤖가 맞추니 다시 뽑지 않아도 된다.
 
 **🤖가 할 것**: 고양이만 잘라 내기 (구석의 제미나이 표시는 여백과 함께 빠진다) → 2048×2048 · 배경색 통일 → 세 방향의 귀 끝 · 발바닥 높이 맞추기 → 가로줄 확인 그림.
 
