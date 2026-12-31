@@ -6,6 +6,63 @@
 
 ---
 
+## R13. 3D 고양이 색 바꾸기 — 치즈 고양이 (제미나이 웹 채팅용)
+
+샴 모델을 찍은 사진의 **털색만** 바꿔 받아서 🤖가 모델에 되붙인다. 사진은 `Art/3D/Siam/recolor_input/` (앞·옆·뒤·위를 같은 배율로 찍음, 카메라 값 `cameras.json`, 스크립트 `Tools/siam/6_views.py`).
+
+**쓰는 법**
+- 새 채팅에 `siam_sheet.png` **한 장만** 첨부하고 아래를 붙여 넣는다. 네 방향을 한 번에 칠해야 줄무늬가 서로 맞는다.
+- 원본 크기로 내려받아 `Art/3D/Nanobanana3/recolor/cheese_sheet_v1.png`로 저장.
+- ⚠ 모델의 **형태를 고칠 생각이면 그것부터.** 형태가 바뀌면 사진을 다시 찍고 색도 다시 받아야 한다.
+
+```text
+Edit the attached image. It shows ONE 3D cat character in four views: top-left = front, top-right = side, bottom-left = back, bottom-right = seen from directly above.
+
+Change ONLY the fur color and pattern. Turn this Siamese cat into an orange tabby ("cheese") cat.
+
+NEW FUR
+- Base fur: warm, soft orange over the head, ears, back, sides, arms and legs.
+- Stripes: darker orange, wide, simple and few, with soft edges.
+  - Forehead: three short stripes forming a simple "M".
+  - Cheeks: two short stripes on each side.
+  - Back: one stripe down the middle of the spine, with four wide bands curving from it down each side.
+  - Arms and legs: two bands on each.
+- Creamy white: the muzzle around the nose and mouth, the oval belly patch, and the paws (like short socks).
+- Remove all the dark brown Siamese coloring from the face, ears, arms and legs.
+- Eyes: keep the same size, shape, pupils and white highlights, but change the blue iris to warm amber.
+- Keep the nose and the inside of the ears pink. Keep the mouth line.
+
+ALL FOUR VIEWS ARE THE SAME CAT
+- Every stripe must continue from one view to the next at the same height and with the same width and color.
+- The left and right halves of the body have mirrored patterns.
+
+DO NOT CHANGE
+- The outline, pose, proportions, size and position of every view. Each view must line up exactly with the original when placed on top of it.
+- The layout: four views in a square image on the same plain background.
+- Do not add a tail, whiskers, outlines, fur strands, clothes, text, labels or shadows.
+
+STYLE
+- Smooth, clean, flat colors like a hand-painted game texture. Very even light, no strong shading.
+```
+
+**고칠 때** (같은 채팅에서 한 줄씩)
+
+| 이런 문제 | 붙여 넣을 말 |
+|---|---|
+| 자세 · 크기 · 자리가 바뀜 | 고치지 말고 **새 채팅에서 다시** |
+| 줄무늬가 너무 많거나 가늘음 | `Keep everything else identical. Use fewer, wider stripes with soft edges.` |
+| 방향마다 무늬가 다름 | `Keep everything else identical. Make the stripes in the side, back and top views match each other in height, width and color.` |
+| 귀 · 손발에 갈색이 남음 | `Keep everything else identical. Replace all remaining dark brown fur with the orange tabby colors.` |
+| 털 결 · 외곽선이 생김 | `Keep everything else identical. Remove fur strands and outlines; use smooth flat colors.` |
+
+**다른 고양이로**: `Turn this ... cat`의 고양이 이름, `NEW FUR` 칸, `고칠 때` 표의 색 이름만 바꾼다. 나머지는 그대로.
+
+**사람이 볼 것**: 원본과 윤곽이 같은가 · 옆과 뒤의 줄무늬 높이가 비슷한가 · 눈이 그대로인가. 조금 어긋나는 것은 🤖가 맞춘다.
+
+**🤖가 할 것**: 원본과 윤곽 겹쳐 보기 → 네 방향을 모델에 되붙이고 이음매 섞기 (반대쪽 옆은 뒤집어 씀) → 안 찍힌 곳(턱 밑 · 팔 안쪽 · 발바닥) 채우기 → 눈은 원래 것에 홍채 색만 → 꼬리 색 → 시험 방에서 확인.
+
+---
+
 ## R12. 3D로 만들 고양이의 기준 그림 — 앞 · 옆 · 뒤 (`Model_Sheets_v1/CAT1`)
 
 AI 3D 도구에 넣을 그림. 바구니를 멘 채로 넣으면 몸과 한 덩어리가 되므로 **몸 · 바구니 · 작물을 따로** 그린다. 쓰는 법은 [ai_3d_modeling](ai_3d_modeling.md).
