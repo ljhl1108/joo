@@ -11,38 +11,39 @@
 샴 모델을 찍은 사진의 **털색만** 바꿔 받아서 🤖가 모델에 되붙인다. 사진은 `Art/3D/Siam/recolor_input/` (앞·옆·뒤·위를 같은 배율로 찍음, 카메라 값 `cameras.json`, 스크립트 `Tools/siam/6_views.py`).
 
 **쓰는 법**
-- 새 채팅에 `siam_sheet.png` **한 장만** 첨부하고 아래를 붙여 넣는다. 네 방향을 한 번에 칠해야 줄무늬가 서로 맞는다.
+- 새 채팅에 **두 장을 순서대로** 첨부한다: ① `siam_sheet.png` (칠할 모델) ② `cheese_ref.png` (털 무늬 참고 — 예전에 뽑은 치즈 그림 앞·옆·뒤를 한 장으로 정리한 것, `Tools/siam/7_cheese_ref.py`). 네 방향을 한 번에 칠해야 줄무늬가 서로 맞는다.
 - 원본 크기로 내려받아 `Art/3D/Nanobanana3/recolor/cheese_sheet_v1.png`로 저장.
 - ⚠ 모델의 **형태를 고칠 생각이면 그것부터.** 형태가 바뀌면 사진을 다시 찍고 색도 다시 받아야 한다.
 
 ```text
-Edit the attached image. It shows ONE 3D cat character in four views: top-left = front, top-right = side, bottom-left = back, bottom-right = seen from directly above.
+Two images are attached.
+- IMAGE 1 is the picture to edit. It shows ONE 3D cat character in four views: top-left = front, top-right = side, bottom-left = back, bottom-right = seen from directly above.
+- IMAGE 2 is ONLY a reference for fur color and pattern: an orange tabby cat from the front, side and back.
 
-Change ONLY the fur color and pattern. Turn this Siamese cat into an orange tabby ("cheese") cat.
+Edit IMAGE 1: repaint its fur with the colors and markings of the cat in IMAGE 2. The result must be IMAGE 1 with new fur, not a new drawing of the cat in IMAGE 2.
 
-NEW FUR
-- Base fur: warm, soft orange over the head, ears, back, sides, arms and legs.
-- Stripes: darker orange, wide, simple and few, with soft edges.
-  - Forehead: three short stripes forming a simple "M".
-  - Cheeks: two short stripes on each side.
-  - Back: one stripe down the middle of the spine, with four wide bands curving from it down each side.
-  - Arms and legs: two bands on each.
-- Creamy white: the muzzle around the nose and mouth, the oval belly patch, and the paws (like short socks).
-- Remove all the dark brown Siamese coloring from the face, ears, arms and legs.
-- Eyes: keep the same size, shape, pupils and white highlights, but change the blue iris to warm amber.
-- Keep the nose and the inside of the ears pink. Keep the mouth line.
+TAKE FROM IMAGE 2
+- The orange base color, the darker orange stripe color and the cream white.
+- Where the markings are: three stripes on the forehead, two stripes on each cheek, the stripes on the back, sides, arms and legs, the cream white face, belly and paws.
+- Keep the stripes wide, simple and few.
+
+DO NOT TAKE FROM IMAGE 2
+- Its body shape, head shape, pose, eyes, nose, mouth, layout, black outlines, toe lines or flat cartoon drawing style.
+
+KEEP FROM IMAGE 1, EXACTLY
+- The outline, pose, proportions, size and position of all four views. Each view must line up exactly with the original when placed on top of it.
+- The four-view layout in a square image, and the plain background.
+- The eyes: same size, shape, pupils and white highlights. Only change the blue iris to warm amber.
+- The pink nose, the mouth line, the pink inside of the ears, and the soft 3D look.
 
 ALL FOUR VIEWS ARE THE SAME CAT
 - Every stripe must continue from one view to the next at the same height and with the same width and color.
 - The left and right halves of the body have mirrored patterns.
+- View from above: continue the forehead stripes over the top of the head; the backs of the ears are orange.
 
-DO NOT CHANGE
-- The outline, pose, proportions, size and position of every view. Each view must line up exactly with the original when placed on top of it.
-- The layout: four views in a square image on the same plain background.
-- Do not add a tail, whiskers, outlines, fur strands, clothes, text, labels or shadows.
-
-STYLE
-- Smooth, clean, flat colors like a hand-painted game texture. Very even light, no strong shading.
+Remove all the dark brown Siamese coloring from the face, ears, arms and legs.
+Do not add a tail, whiskers, outlines, fur strands, clothes, text, labels or shadows.
+Smooth, clean colors with very even light and no strong shading.
 ```
 
 **고칠 때** (같은 채팅에서 한 줄씩)
@@ -50,12 +51,13 @@ STYLE
 | 이런 문제 | 붙여 넣을 말 |
 |---|---|
 | 자세 · 크기 · 자리가 바뀜 | 고치지 말고 **새 채팅에서 다시** |
+| 2번 그림의 고양이를 새로 그려 버림 | 고치지 말고 **새 채팅에서 다시** — 첨부 순서 확인. 두 번 그러면 `cheese_ref.png`를 빼고 1번만 첨부한 뒤 무늬를 글로 적는다 |
 | 줄무늬가 너무 많거나 가늘음 | `Keep everything else identical. Use fewer, wider stripes with soft edges.` |
 | 방향마다 무늬가 다름 | `Keep everything else identical. Make the stripes in the side, back and top views match each other in height, width and color.` |
 | 귀 · 손발에 갈색이 남음 | `Keep everything else identical. Replace all remaining dark brown fur with the orange tabby colors.` |
 | 털 결 · 외곽선이 생김 | `Keep everything else identical. Remove fur strands and outlines; use smooth flat colors.` |
 
-**다른 고양이로**: `Turn this ... cat`의 고양이 이름, `NEW FUR` 칸, `고칠 때` 표의 색 이름만 바꾼다. 나머지는 그대로.
+**다른 고양이로**: 2번 그림을 그 고양이 그림으로 바꾸고, `TAKE FROM IMAGE 2` 칸 · 눈 색 · `orange`라고 쓴 곳을 고친다. 참고 그림은 그림자와 배경이 단순하고 앞 · 옆 · 뒤가 다 보이는 것이 좋다.
 
 **사람이 볼 것**: 원본과 윤곽이 같은가 · 옆과 뒤의 줄무늬 높이가 비슷한가 · 눈이 그대로인가. 조금 어긋나는 것은 🤖가 맞춘다.
 
