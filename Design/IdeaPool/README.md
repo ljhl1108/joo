@@ -3,43 +3,51 @@
 > 일일 루틴이 매일 한 장씩 쌓는 **받은 편지함**. 쓸 만한 것은 `Design/01~08` 설계 문서나 `TODO.md`로 옮긴다.
 > 주제별로 보려면 [BY_TOPIC.md](BY_TOPIC.md). 이 파일은 `python Design/tidy.py`가 만든다 (손으로 고치지 말 것).
 
-총 212일치 · 마지막 2026-12-31
+총 213일치 · 마지막 2027-01-01
 
-## 2026-12
+## 2027-01
 
 | 날짜 | 조사한 게임 | 기술 주제 | 완성 기능 |
 |---|---|---|---|
-| [12-31](2026-12-31.md) | Tunic | 동료·패밀리어 따라다니기 | UI 글자 크기 옵션 |
-| [12-30](2026-12-30.md) | Bomberman · Gauntlet | 시한 폭탄·연쇄 폭발 | 빌드 공유 코드 |
-| [12-29](2026-12-29.md) | Spiritfarer · Moving Out | 상태이상·버프 아이콘 HUD 바 | 효과음 자막(사운드 캡션) |
-| [12-28](2026-12-28.md) | Gloomhaven | AnimationCurve 기반 수치 곡선 튜닝 | 프리런 로드아웃 프리셋 저장 |
-| [12-27](2026-12-27.md) | Terraria | 디졸브 사망·소환 셰이더 | 키워드 용어집 툴팁 |
-| [12-26](2026-12-26.md) | Tangledeep | 효과음 변주(반복 피로 방지) | 광과민성 안전 옵션 |
-| [12-25](2026-12-25.md) | Plants vs. Zombies | 코요테 타임·입력 관용 | 프레임 제한·VSync 설정 |
-| [12-24](2026-12-24.md) | Kingdom Two Crowns | 원거리 적 거리 유지(카이팅) AI | 한국어 조사 자동 처리 |
-| [12-23](2026-12-23.md) | Pikmin 4 | Jobs·Burst 대량 업데이트 | Steam Input 게임패드 지원 |
-| [12-22](2026-12-22.md) | Rogue Legacy (원작) | 장비 접사 무작위 부여 | 세이브 무결성 검사 |
-| [12-21](2026-12-21.md) | Dungeon Defenders | 낮은 체력 경고 피드백 | 포커스 잃으면 자동 일시정지 |
-| [12-20](2026-12-20.md) | Hero Siege | 군중 제어 감쇠 | 런 하이라이트 기록 |
-| [12-19](2026-12-19.md) | Minecraft Dungeons | CSV → ScriptableObject 파이프라인 | 대사 속도·가독성 옵션 |
-| [12-18](2026-12-18.md) | Slay the Spire 2 | 원소 반응 시스템 | 세이브 파일 백업·손상 복구 |
-| [12-17](2026-12-17.md) | Shotgun King + Biped | 이야기 진행 플래그 시스템 | 조작법 참고 화면 |
-| [12-16](2026-12-16.md) | Clair Obscur: Expedition 33 + SteamWorld Heist 2 | 비대칭 협동 공유 자원 경제 설계 | 로어 파편 수집 시스템 |
-| [12-15](2026-12-15.md) | UFO50 + Stellar Blade | Hitscan 근접 타격 감지 | 개인정보 동의 화면 (GDPR/Steam) |
-| [12-14](2026-12-14.md) | RAD + Foregone | 멀티플레이어 적 타겟 우선순위 | 에셋 라이선스 추적 |
-| [12-13](2026-12-13.md) | Astral Chain | Unity Splines 이동 경로 | 대화 기록(백로그) UI |
-| [12-12](2026-12-12.md) | Backpack Battles | 그리드 인벤토리 드래그앤드롭 | 2인 공유 세이브 설계 |
-| [12-11](2026-12-11.md) | Pyre, Shovel Knight Pocket Dungeon | Equipment Sprite Layer Visual System | DLC and Expansion Architecture |
-| [12-10](2026-12-10.md) | Pizza Tower + Shovel Knight | Multi-Frame Hit Window System | Endless Survival Mode |
-| [12-09](2026-12-09.md) | Overcooked 2 + Left 4 Dead 2 | Item Comparison UI | New Game Plus System |
-| [12-08](2026-12-08.md) | Luck Be a Landlord + Boneraiser Minions | Dynamic Destructible Props System | Runtime Debug Overlay System |
-| [12-07](2026-12-07.md) | Hotline Miami | Player Charge Attack Hold-Release System | Animated Main Menu Background System |
-| [12-06](2026-12-06.md) | Ultrakill · Path of Exile 2 | 확률 보정 시스템 (Pity System) | Steam 가격 책정 & 출시 타이밍 전략 |
-| [12-05](2026-12-05.md) | Void Bastards · Metal Slug | 아이템 분해·해체(Salvage) 시스템 | 디스플레이 모드 · 해상도 · 전체화면 시스템 |
-| [12-04](2026-12-04.md) | NeuroVoider | Co-op Emote & Ping Communication System | Co-op Two-Player Profile System |
-| [12-03](2026-12-03.md) | Tribes of Midgard, Dead Estate | 절차적 복도 생성 | 첫 실행 화면 흐름 |
-| [12-02](2026-12-02.md) | Tactical Breach Wizards | 2D 전투 데칼 / 흔적 마크 시스템 | 애니메이션 런 종료 추모 화면 |
-| [12-01](2026-12-01.md) | Dragon's Crown, Scarlet Tower | 쉐이더 복합 상태이상 시각화 | 2인 협동 인연 성장 시스템 |
+| [01-01](2027-01-01.md) | Mewgenics | Input Action Interactions (Hold/Tap) | 화면 읽기(TTS) 접근성 |
+
+<details><summary><b>2026-12</b> (31일)</summary>
+
+| 날짜 | 조사한 게임 | 기술 주제 | 완성 기능 |
+|---|---|---|---|
+| [12-31](2026-12/2026-12-31.md) | Tunic | 동료·패밀리어 따라다니기 | UI 글자 크기 옵션 |
+| [12-30](2026-12/2026-12-30.md) | Bomberman · Gauntlet | 시한 폭탄·연쇄 폭발 | 빌드 공유 코드 |
+| [12-29](2026-12/2026-12-29.md) | Spiritfarer · Moving Out | 상태이상·버프 아이콘 HUD 바 | 효과음 자막(사운드 캡션) |
+| [12-28](2026-12/2026-12-28.md) | Gloomhaven | AnimationCurve 기반 수치 곡선 튜닝 | 프리런 로드아웃 프리셋 저장 |
+| [12-27](2026-12/2026-12-27.md) | Terraria | 디졸브 사망·소환 셰이더 | 키워드 용어집 툴팁 |
+| [12-26](2026-12/2026-12-26.md) | Tangledeep | 효과음 변주(반복 피로 방지) | 광과민성 안전 옵션 |
+| [12-25](2026-12/2026-12-25.md) | Plants vs. Zombies | 코요테 타임·입력 관용 | 프레임 제한·VSync 설정 |
+| [12-24](2026-12/2026-12-24.md) | Kingdom Two Crowns | 원거리 적 거리 유지(카이팅) AI | 한국어 조사 자동 처리 |
+| [12-23](2026-12/2026-12-23.md) | Pikmin 4 | Jobs·Burst 대량 업데이트 | Steam Input 게임패드 지원 |
+| [12-22](2026-12/2026-12-22.md) | Rogue Legacy (원작) | 장비 접사 무작위 부여 | 세이브 무결성 검사 |
+| [12-21](2026-12/2026-12-21.md) | Dungeon Defenders | 낮은 체력 경고 피드백 | 포커스 잃으면 자동 일시정지 |
+| [12-20](2026-12/2026-12-20.md) | Hero Siege | 군중 제어 감쇠 | 런 하이라이트 기록 |
+| [12-19](2026-12/2026-12-19.md) | Minecraft Dungeons | CSV → ScriptableObject 파이프라인 | 대사 속도·가독성 옵션 |
+| [12-18](2026-12/2026-12-18.md) | Slay the Spire 2 | 원소 반응 시스템 | 세이브 파일 백업·손상 복구 |
+| [12-17](2026-12/2026-12-17.md) | Shotgun King + Biped | 이야기 진행 플래그 시스템 | 조작법 참고 화면 |
+| [12-16](2026-12/2026-12-16.md) | Clair Obscur: Expedition 33 + SteamWorld Heist 2 | 비대칭 협동 공유 자원 경제 설계 | 로어 파편 수집 시스템 |
+| [12-15](2026-12/2026-12-15.md) | UFO50 + Stellar Blade | Hitscan 근접 타격 감지 | 개인정보 동의 화면 (GDPR/Steam) |
+| [12-14](2026-12/2026-12-14.md) | RAD + Foregone | 멀티플레이어 적 타겟 우선순위 | 에셋 라이선스 추적 |
+| [12-13](2026-12/2026-12-13.md) | Astral Chain | Unity Splines 이동 경로 | 대화 기록(백로그) UI |
+| [12-12](2026-12/2026-12-12.md) | Backpack Battles | 그리드 인벤토리 드래그앤드롭 | 2인 공유 세이브 설계 |
+| [12-11](2026-12/2026-12-11.md) | Pyre, Shovel Knight Pocket Dungeon | Equipment Sprite Layer Visual System | DLC and Expansion Architecture |
+| [12-10](2026-12/2026-12-10.md) | Pizza Tower + Shovel Knight | Multi-Frame Hit Window System | Endless Survival Mode |
+| [12-09](2026-12/2026-12-09.md) | Overcooked 2 + Left 4 Dead 2 | Item Comparison UI | New Game Plus System |
+| [12-08](2026-12/2026-12-08.md) | Luck Be a Landlord + Boneraiser Minions | Dynamic Destructible Props System | Runtime Debug Overlay System |
+| [12-07](2026-12/2026-12-07.md) | Hotline Miami | Player Charge Attack Hold-Release System | Animated Main Menu Background System |
+| [12-06](2026-12/2026-12-06.md) | Ultrakill · Path of Exile 2 | 확률 보정 시스템 (Pity System) | Steam 가격 책정 & 출시 타이밍 전략 |
+| [12-05](2026-12/2026-12-05.md) | Void Bastards · Metal Slug | 아이템 분해·해체(Salvage) 시스템 | 디스플레이 모드 · 해상도 · 전체화면 시스템 |
+| [12-04](2026-12/2026-12-04.md) | NeuroVoider | Co-op Emote & Ping Communication System | Co-op Two-Player Profile System |
+| [12-03](2026-12/2026-12-03.md) | Tribes of Midgard, Dead Estate | 절차적 복도 생성 | 첫 실행 화면 흐름 |
+| [12-02](2026-12/2026-12-02.md) | Tactical Breach Wizards | 2D 전투 데칼 / 흔적 마크 시스템 | 애니메이션 런 종료 추모 화면 |
+| [12-01](2026-12/2026-12-01.md) | Dragon's Crown, Scarlet Tower | 쉐이더 복합 상태이상 시각화 | 2인 협동 인연 성장 시스템 |
+
+</details>
 
 <details><summary><b>2026-11</b> (29일)</summary>
 
