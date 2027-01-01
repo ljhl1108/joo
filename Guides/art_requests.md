@@ -10,6 +10,8 @@
 
 샴 모델을 찍은 사진의 **털색만** 바꿔 받아서 🤖가 모델에 되붙인다. 사진은 `Art/3D/Siam/recolor_input/` (앞·옆·뒤·위를 같은 배율로 찍음, 카메라 값 `cameras.json`, 스크립트 `Tools/siam/6_views.py`).
 
+**결과 (01-01) — 첫 판에 성공, 연결됨** (`df9d27b`). 받은 그림 `recolor_input/cheese_sheet_v1.png.png`, 윤곽이 원본과 96~97% 일치. `Tools/siam/8_recolor.py`가 사진에서 주황 · 줄무늬 · 크림을 읽어 평평한 색으로 칠함 → `cheese_color.png` · `cheese_props.png`(꼬리 줄무늬). 팔에 가린 옆구리 줄무늬는 새로 그림. 다른 털색도 같은 방법으로.
+
 **쓰는 법**
 - 새 채팅에 **두 장을 순서대로** 첨부한다: ① `siam_sheet.png` (칠할 모델) ② `cheese_ref.png` (털 무늬 참고 — 예전에 뽑은 치즈 그림 앞·옆·뒤를 한 장으로 정리한 것, `Tools/siam/7_cheese_ref.py`). 네 방향을 한 번에 칠해야 줄무늬가 서로 맞는다.
 - 원본 크기로 내려받아 `Art/3D/Nanobanana3/recolor/cheese_sheet_v1.png`로 저장.
